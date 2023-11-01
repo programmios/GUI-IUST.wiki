@@ -1,5 +1,58 @@
 مرحله اول:
-روی فایل qt-opensource-windows-x86.exe کلیک کنید
+روی فایل qt-opensource-windows-x86-5.12.12 کلیک کنید
 ***
 مرحله دوم:
+گزینه ی sign up رو بزنین
+***
+مرحله سوم:
+ایمیلتون رو وارد کنید و رمزعبور رو مشخص کنید و تیکِ
+I accept the service terms
+رو بزنین و در ادامه
+next رو بزنین.
+***
+مرحله چهارم:
+به ایمیلتون برین و روی لینک 
+VERIFY HERE
+کلیک کنین.
+***
+مرحله پنجم:
+نام و نام خانوادگی رو وارد کنید
+role رو 
+Developer/Engineer
+بزنین.
+تیک 
+I am an individual person not using QT for any company رو بزنین.
+کشور هم که ایران اوکیه.
+شهر تهران.
+شماره تلفن هم با 
++989XX وارد کنین
+تیک آخر رو هم اگه دوست دارین بزنین!
+confirm رو بزنین.
+***
+مرحله ششم:
+به اپلیکیشن برگردید و با ایمیل و پسوردی که زده بودین لاگین کنین
+هر دو تیک
+I have read and agree to the terms and conditions of using open source QT
+I'm an individual and do not use QT for any company
+رو بزنین.
+دوبار متوالی next رو بزنین
+***
+مرحله هفتم:
+لطفا محل نصب رو تغییر ندید و مثل دانشجوهای خوب باز هم next رو بزنین.
+تیک QT 5.12.12 رو بزنین 
+و دوباره next.
+***
+مرحله هشتم:
+تیک 
+I have read and agree to the terms contained in the license agreements
+رو بزنین و باز هم دوبار متوالی
+next رو بزنین
+***
+مرحله هشتم:
+install رو بزنین و صبر کنید
+زیاد هم باید صبر کنید :/
+در این مرحله میتونین برین یه سریال جذاب ببینین مثلا Friends :))
+***
+
+
 
